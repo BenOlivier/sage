@@ -56,7 +56,7 @@ Sage/
 - No third-party dependencies unless absolutely necessary
 
 ## Current build status
-See PROGRESS.md
+See docs/PROGRESS.md
 
 ## In scope (MVP)
 - Onboarding (3 screens)
@@ -80,8 +80,8 @@ See PROGRESS.md
 ## Build & Run
 
 ```bash
-# Build
-xcodebuild -project sage.xcodeproj -scheme sage -sdk iphonesimulator -configuration Debug build
+# Build, install, and launch on iPhone 17 Pro simulator
+bash scripts/run.sh
 
 # Run tests (when added)
 xcodebuild -project sage.xcodeproj -scheme sage -sdk iphonesimulator -configuration Debug test

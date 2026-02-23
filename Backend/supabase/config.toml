@@ -1,0 +1,19 @@
+[project]
+id = "" # Set after creating Supabase project
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+
+[auth.external.apple]
+enabled = true
+client_id = "" # Set in Supabase dashboard
+secret = ""    # Set in Supabase dashboard
